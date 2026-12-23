@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BrokenGPT — Est. 1994</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <div class="title-bar">
+
+                <span>BrokenGPT.exe</span>
+
+                <div class="window-controls" aria-hidden="true">
+                    <span>_</span>
+                    <span>□</span>
+                    <span>×</span>
+                </div>
+
+            </div>
+            <nav class="menu-bar">
+
+                <details class="menu">
+                    <summary>Settings</summary>
+            
+                    <div class="dropdown">
+                        <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            See code base
+                        </a>
+                    </div>
+            
+                </details>
+            
+            </nav>
+            <div class="welcome">
+
+                <h2>BrokenGPT <small>EST. 1994</small></h2>
+
+                <p>Your argument has encountered a fatal error.</p>
+
+            </div>
+
+        </header>
+
+        <div id="chat-box" role="log" aria-live="polite">
+
+            <div class="message contra-message">
+                System initialized successfully.
+                Unfortunately for you, so did my personality.
+                What's your argument?
+            </div>
+
+        </div>
+
+        <form id="chat-form">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Enter your argument..."
+                aria-label="Your argument"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit">Send</button>
+
+        </form>
+
+        <footer class="status-bar">
+            <span id="status">System ready</span>
+            <span>BrokenGPT v0.1</span>
+        </footer>
+
+    </div>
+    <div id="error-overlay" class="hidden">
+
+        <div class="error-window">
+    
+            <div class="title-bar">
+                BrokenGPT.exe - Fatal Error
+            </div>
+    
+            <div class="error-content">
+                <div class="error-icon">×</div>
+    
+                <div>
+                    <strong>ERROR 1994: Argument quota exceeded.</strong>
+    
+                    <p>You've wasted enough of our computing resources.</p>
+    
+                    <p>We're running a questionable website,
+                       not a NASA supercomputer.</p>
+                </div>
+            </div>
+    
+            <div class="error-buttons">
+                <button id="restart-button">Restart Debate</button>
+            </div>
+    
+        </div>
+    
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
