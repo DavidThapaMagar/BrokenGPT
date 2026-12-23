@@ -22,7 +22,7 @@ The web app runs as **BrokenGPT**, a chat window styled like a 1994 desktop prog
 ## Project structure
 
 ```
-CONTRA/
+BrokenGPT/
 ├── app.py              # Flask web server and /chat API
 ├── main.py             # Terminal chat version
 ├── models.py           # Lists the models available on your Groq account
@@ -39,8 +39,8 @@ CONTRA/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/DavidThapaMagar/CONTRA.git
-cd CONTRA
+git clone https://github.com/DavidThapaMagar/BrokenGPT.git
+cd BrokenGPT
 ```
 
 ### 2. Create a virtual environment and install dependencies
